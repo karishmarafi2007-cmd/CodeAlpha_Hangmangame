@@ -36,7 +36,7 @@ The Hangman Game is a simple text-based Python project where the player tries to
 
 **********SAMPLE OOUTPUT**********
 
-<img width="861" height="419" alt="Image" src="C:\Users\SHAIK\Downloads\H1.jpeg" />
+<img width="636" height="854" alt="Image" src="https://github.com/user-attachments/assets/595cd733-29ee-43ab-919f-23f2c9896446" />
 
 
 ***********LEARNING OUTCOMES:**********
